@@ -1,0 +1,1699 @@
+{
+  "users": [
+    {
+      "id": "user-demo-customer",
+      "name": "محمد الصالح بن عمارة",
+      "phone": "98123456",
+      "email": "mohamed.customer@koulni.tn",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "customer",
+      "neighborhood": "حي النور",
+      "address": "شارع البيئة قرب جامع النور، بئر علي بن خليفة",
+      "addresses": [
+        {
+          "id": "addr-1",
+          "label": "المنزل",
+          "neighborhood": "حي النور",
+          "address": "شارع البيئة قرب جامع النور، بئر علي بن خليفة",
+          "isDefault": true
+        },
+        {
+          "id": "addr-2",
+          "label": "العمل",
+          "neighborhood": "وسط المدينة (شارع الحبيب بورقيبة)",
+          "address": "مقابل القباضة المالية، بئر علي بن خليفة",
+          "isDefault": false
+        }
+      ],
+      "createdAt": "2026-12-01T13:39:56.127Z"
+    },
+    {
+      "id": "user-demo-rest-1",
+      "name": "سفيان الخليفي (فاست فود بن خليفة)",
+      "phone": "20111222",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "restaurant",
+      "neighborhood": "وسط المدينة",
+      "address": "شارع الحبيب بورقيبة، بئر علي بن خليفة",
+      "restaurantId": "rest-1",
+      "createdAt": "2026-12-01T13:39:56.128Z"
+    },
+    {
+      "id": "user-demo-rest-2",
+      "name": "أنيس النوري (بيتزيريا النور)",
+      "phone": "22333444",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "restaurant",
+      "neighborhood": "حي النور",
+      "address": "نهج الحبيب ثامر، بئر علي بن خليفة",
+      "restaurantId": "rest-2",
+      "createdAt": "2026-12-01T13:39:56.128Z"
+    },
+    {
+      "id": "user-demo-rest-3",
+      "name": "مبروك البركة (كفتاجي وصحن البركة)",
+      "phone": "98555666",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "restaurant",
+      "neighborhood": "بئر علي القديمة",
+      "address": "قرب السوق الأسبوعي، بئر علي بن خليفة",
+      "restaurantId": "rest-3",
+      "createdAt": "2026-12-01T13:39:56.128Z"
+    },
+    {
+      "id": "user-demo-rest-4",
+      "name": "بلقاسم الأندلسي (سناك ومقلوب الأندلس)",
+      "phone": "54123789",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "restaurant",
+      "neighborhood": "حي الخضراء",
+      "address": "طريق صفاقس كلم 1، بئر علي بن خليفة",
+      "restaurantId": "rest-4",
+      "createdAt": "2026-12-01T13:39:56.129Z"
+    },
+    {
+      "id": "user-demo-rest-5",
+      "name": "حمزة الواحي (كافيه وعصائر الواحة)",
+      "phone": "29888999",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "restaurant",
+      "neighborhood": "حي الاستقلال",
+      "address": "ساحة الاستقلال، بئر علي بن خليفة",
+      "restaurantId": "rest-5",
+      "createdAt": "2026-12-01T13:39:56.129Z"
+    },
+    {
+      "id": "user-demo-rest-grocery",
+      "name": "عماد النور (مغازة وبقالة النور)",
+      "phone": "26111222",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "restaurant",
+      "neighborhood": "حي النور",
+      "address": "نهج السوق المركزي، بئر علي بن خليفة",
+      "restaurantId": "rest-grocery-1",
+      "createdAt": "2026-12-01T13:39:56.129Z"
+    },
+    {
+      "id": "user-demo-admin",
+      "name": "إدارة منصة كولني (بئر علي بن خليفة)",
+      "phone": "99000111",
+      "passwordHash": "d50d495a0e06c0e581239c12fafa2e35179d5f135cfb45966b7746a06a840034",
+      "role": "admin",
+      "neighborhood": "وسط المدينة",
+      "address": "المقر المركزي، بئر علي بن خليفة، صفاقس",
+      "createdAt": "2026-12-01T13:39:56.129Z"
+    },
+    {
+      "id": "user-demo-delivery",
+      "name": "أنور الطرابلسي (Livreur Anouar)",
+      "phone": "21000111",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "delivery",
+      "deliveryStatus": "available",
+      "vehicleType": "دراجة نارية سريعة (Forza 125)",
+      "neighborhood": "وسط المدينة",
+      "address": "شارع الحبيب بورقيبة، بئر علي بن خليفة",
+      "createdAt": "2026-12-01T13:39:56.129Z"
+    },
+    {
+      "id": "user-demo-delivery-2",
+      "name": "حسام الخليفي (Livreur Houssem)",
+      "phone": "21000222",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "delivery",
+      "deliveryStatus": "available",
+      "vehicleType": "سكوتر توصيل حراري",
+      "neighborhood": "حي النور",
+      "address": "حي النور قرب جامع النور، بئر علي بن خليفة",
+      "createdAt": "2026-12-01T13:39:56.130Z"
+    },
+    {
+      "id": "user-demo-delivery-3",
+      "name": "وائل الفرجاني (Livreur Wael)",
+      "phone": "21000333",
+      "passwordHash": "5126e2a81bcc9d0bd9b3f0de2393fddb1b739375094e7de4671010159ee6b195",
+      "role": "delivery",
+      "deliveryStatus": "busy",
+      "vehicleType": "دراجة نارية",
+      "neighborhood": "حي الخضراء",
+      "address": "طريق صفاقس كلم 1، بئر علي بن خليفة",
+      "createdAt": "2026-12-01T13:39:56.130Z"
+    },
+    {
+      "id": "user-1796213051532-146",
+      "name": "kkkkkkkkk",
+      "phone": "12345678",
+      "passwordHash": "fd9f4ec48132584ee2c2eea3c60359474e80b3a54e42198c056acee282f16005",
+      "role": "customer",
+      "neighborhood": "حي النور",
+      "address": "jj",
+      "addresses": [
+        {
+          "id": "addr-1796213051532",
+          "label": "المنزل",
+          "neighborhood": "حي النور",
+          "address": "jj",
+          "isDefault": true
+        }
+      ],
+      "createdAt": "2026-12-02T12:04:11.532Z"
+    }
+  ],
+  "tokens": {
+    "dXNlci1kZW1vLWN1c3RvbWVyOjE3OTYyOTIyNzQxNDc6NmNhMWU1MmE3YmI3YTQ0ODUyNDM4YTVh": "user-demo-customer"
+  },
+  "categories": [
+    {
+      "id": "cat-mlawi",
+      "name": "ملاوي",
+      "slug": "mlawi",
+      "icon": "🫓",
+      "storeType": "restaurant",
+      "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-chapati",
+      "name": "شباتي",
+      "slug": "chapati",
+      "icon": "🥙",
+      "storeType": "restaurant",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-kaskrout",
+      "name": "كسكروت",
+      "slug": "kaskrout",
+      "icon": "🥖",
+      "storeType": "restaurant",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-pizza",
+      "name": "بيتزا",
+      "slug": "pizza",
+      "icon": "🍕",
+      "storeType": "restaurant",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-tacos",
+      "name": "طاكوس",
+      "slug": "tacos",
+      "icon": "🌯",
+      "storeType": "restaurant",
+      "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-burger",
+      "name": "برغر",
+      "slug": "burger",
+      "icon": "🍔",
+      "storeType": "restaurant",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-kafteji",
+      "name": "كفتاجي",
+      "slug": "kafteji",
+      "icon": "🍳",
+      "storeType": "restaurant",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-drinks",
+      "name": "مشروبات",
+      "slug": "drinks",
+      "icon": "🥤",
+      "storeType": "restaurant",
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-grocery",
+      "name": "بقالة ومواد غذائية",
+      "slug": "grocery",
+      "icon": "🛒",
+      "storeType": "grocery",
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-pharmacy",
+      "name": "شبه صيدلية وعناية",
+      "slug": "pharmacy",
+      "icon": "💊",
+      "storeType": "pharmacy",
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-shop",
+      "name": "متاجر ومكتبة وهدايا",
+      "slug": "shop",
+      "icon": "🛍️",
+      "storeType": "shop",
+      "image": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-1",
+      "name": "فاست فود بن خليفة (تجريبي)",
+      "storeType": "restaurant",
+      "categoryIds": [
+        "cat-mlawi",
+        "cat-chapati",
+        "cat-kaskrout"
+      ],
+      "description": "أشهر ملاوي وشباتي وكسكروت بالهريسة العربي والتن في قلب بئر علي بن خليفة.",
+      "location": "شارع الحبيب بورقيبة، وسط مدينة بئر علي بن خليفة",
+      "neighborhood": "وسط المدينة",
+      "phone": "20111222",
+      "rating": 4.8,
+      "reviewCount": 142,
+      "isOpen": true,
+      "openingHours": "10:00 - 23:30",
+      "commissionRate": 12,
+      "estimatedDeliveryTime": "15 - 25 دقيقة",
+      "deliveryFee": 1.5,
+      "minOrder": 5,
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+      "isDemo": true
+    },
+    {
+      "id": "rest-2",
+      "name": "بيتزيريا النور (تجريبي)",
+      "storeType": "restaurant",
+      "categoryIds": [
+        "cat-pizza",
+        "cat-tacos",
+        "cat-burger"
+      ],
+      "description": "أشهى أنواع البيتزا الإيطالية، طاكوس فرنساوي محشي بالجبن، وبرغر طازج.",
+      "location": "نهج الحبيب ثامر قبالة حي النور، بئر علي بن خليفة",
+      "neighborhood": "حي النور",
+      "phone": "22333444",
+      "rating": 4.9,
+      "reviewCount": 96,
+      "isOpen": true,
+      "openingHours": "11:00 - 00:00",
+      "commissionRate": 12,
+      "estimatedDeliveryTime": "20 - 30 دقيقة",
+      "deliveryFee": 1.5,
+      "minOrder": 8,
+      "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=800&q=80",
+      "isDemo": true
+    },
+    {
+      "id": "rest-3",
+      "name": "كفتاجي وصحن البركة (تجريبي)",
+      "storeType": "restaurant",
+      "categoryIds": [
+        "cat-kafteji",
+        "cat-kaskrout"
+      ],
+      "description": "كفتاجي حار بالعظمة والقرع، صحن تونسي، وصحن مشوي بالكبّاب وفريت مقرمشة.",
+      "location": "قرب السوق الأسبوعي ومحطة اللواج، بئر علي بن خليفة",
+      "neighborhood": "بئر علي القديمة",
+      "phone": "98555666",
+      "rating": 4.7,
+      "reviewCount": 78,
+      "isOpen": true,
+      "openingHours": "09:00 - 22:00",
+      "commissionRate": 12,
+      "estimatedDeliveryTime": "15 - 20 دقيقة",
+      "deliveryFee": 1.5,
+      "minOrder": 4,
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+      "isDemo": true
+    },
+    {
+      "id": "rest-4",
+      "name": "سناك ومقلوب الأندلس (تجريبي)",
+      "storeType": "restaurant",
+      "categoryIds": [
+        "cat-mlawi",
+        "cat-chapati",
+        "cat-tacos"
+      ],
+      "description": "سندويتشات متنوعة، مقلوب تونسي سخون، شباتي مهدية وملاوي دبل تشيز.",
+      "location": "طريق صفاقس كلم 1، بئر علي بن خليفة",
+      "neighborhood": "حي الخضراء",
+      "phone": "54123789",
+      "rating": 4.6,
+      "reviewCount": 64,
+      "isOpen": true,
+      "openingHours": "11:30 - 23:30",
+      "commissionRate": 12,
+      "estimatedDeliveryTime": "20 - 35 دقيقة",
+      "deliveryFee": 1.5,
+      "minOrder": 5,
+      "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80",
+      "isDemo": true
+    },
+    {
+      "id": "rest-5",
+      "name": "كافيه وعصائر الواحة (تجريبي)",
+      "storeType": "restaurant",
+      "categoryIds": [
+        "cat-drinks"
+      ],
+      "description": "عصائر طازجة، سيتروناد تونسية باللوز، موخيتو منعش ومشروبات غازية مثلجة.",
+      "location": "ساحة الاستقلال، بئر علي بن خليفة",
+      "neighborhood": "حي الاستقلال",
+      "phone": "29888999",
+      "rating": 4.9,
+      "reviewCount": 52,
+      "isOpen": true,
+      "openingHours": "07:30 - 23:00",
+      "commissionRate": 10,
+      "estimatedDeliveryTime": "10 - 20 دقيقة",
+      "deliveryFee": 1.5,
+      "minOrder": 3,
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+      "isDemo": true
+    },
+    {
+      "id": "rest-grocery-1",
+      "name": "مغازة وبقالة النور (تجريبي)",
+      "storeType": "grocery",
+      "categoryIds": [
+        "cat-grocery",
+        "cat-drinks"
+      ],
+      "description": "مواد غذائية طازجة، زيت زيتون بئر علي، حليب ومشتقاته، خضر وغلال يومية.",
+      "location": "نهج السوق المركزي، بئر علي بن خليفة",
+      "neighborhood": "حي النور",
+      "phone": "26111222",
+      "rating": 4.8,
+      "reviewCount": 47,
+      "isOpen": true,
+      "openingHours": "07:00 - 22:00",
+      "commissionRate": 10,
+      "estimatedDeliveryTime": "20 - 30 دقيقة",
+      "deliveryFee": 1.5,
+      "minOrder": 6,
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80",
+      "isDemo": true
+    },
+    {
+      "id": "rest-pharmacy-1",
+      "name": "شبه صيدلية الأمل بئر علي (تجريبي)",
+      "storeType": "pharmacy",
+      "categoryIds": [
+        "cat-pharmacy"
+      ],
+      "description": "مستلزمات العناية اليومية، فيتامينات، إسعافات أولية، وعناية بالرضع والأم.",
+      "location": "قبالة المستشفى المحلي، بئر علي بن خليفة",
+      "neighborhood": "وسط المدينة",
+      "phone": "27444555",
+      "rating": 4.9,
+      "reviewCount": 38,
+      "isOpen": true,
+      "openingHours": "08:00 - 21:30",
+      "commissionRate": 8,
+      "estimatedDeliveryTime": "15 - 25 دقيقة",
+      "deliveryFee": 1.5,
+      "minOrder": 5,
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=800&q=80",
+      "isDemo": true
+    },
+    {
+      "id": "rest-shop-1",
+      "name": "متجر ومكتبة الياسمين (تجريبي)",
+      "storeType": "shop",
+      "categoryIds": [
+        "cat-shop"
+      ],
+      "description": "أدوات مدرسية ومكتبية، إكسسوارات هواتف، ومنتجات حرفية من خشب الزيتون.",
+      "location": "شارع الاستقلال، بئر علي بن خليفة",
+      "neighborhood": "حي الاستقلال",
+      "phone": "28777888",
+      "rating": 4.7,
+      "reviewCount": 29,
+      "isOpen": true,
+      "openingHours": "08:30 - 20:30",
+      "commissionRate": 12,
+      "estimatedDeliveryTime": "25 - 35 دقيقة",
+      "deliveryFee": 2,
+      "minOrder": 5,
+      "image": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80",
+      "isDemo": true
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "menu-1",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "categoryId": "cat-mlawi",
+      "name": "ملاوي تن وعظمة وجبن",
+      "description": "ملاوي مورقة سخونة مع هريسة عربي، تن ممتاز، عظمة مسموطة وجبن مرحي.",
+      "price": 3.8,
+      "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 10
+    },
+    {
+      "id": "menu-2",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "categoryId": "cat-mlawi",
+      "name": "ملاوي شاورما دجاج متبلة",
+      "description": "عجينة ملاوي طازجة مع قطع دجاج شاورما متبلة بالبهارات الخاصة وجبن موزاريلا.",
+      "price": 4.8,
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 12
+    },
+    {
+      "id": "menu-3",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "categoryId": "cat-chapati",
+      "name": "شباتي تونسي أصيل",
+      "description": "خبزة شباتي طايبة على الطاجين مع عجة عظام، تن، هريسة وزيت زيتونة وجبن.",
+      "price": 4.2,
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 12
+    },
+    {
+      "id": "menu-4",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "categoryId": "cat-kaskrout",
+      "name": "كسكروت تونسي كلاسيك",
+      "description": "باقات مقرمشة، سلاطة مشوية، هريسة، تن، كبار، عظام وجبن.",
+      "price": 3.5,
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+      "isPopular": false,
+      "isAvailable": true,
+      "preparationTimeMinutes": 8
+    },
+    {
+      "id": "menu-5",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "categoryId": "cat-mlawi",
+      "name": "عرض كومبو بن خليفة (تخفيض)",
+      "description": "2 ملاوي سبيسيال مشكلة + باكو فريت سخون + كانيت كوكا أو بوڨا.",
+      "price": 11.5,
+      "discountPrice": 14,
+      "isOffer": true,
+      "isPopular": true,
+      "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=600&q=80",
+      "isAvailable": true,
+      "preparationTimeMinutes": 15
+    },
+    {
+      "id": "menu-6",
+      "restaurantId": "rest-2",
+      "restaurantName": "بيتزيريا النور (تجريبي)",
+      "categoryId": "cat-pizza",
+      "name": "بيتزا نبتون تونة وزيتون",
+      "description": "صلصة طماطم إيطالية مع أعشاب عطرية، موزاريلا غنية، تن وسلاطة خضراء وزيتون أسود.",
+      "price": 9.5,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 18
+    },
+    {
+      "id": "menu-7",
+      "restaurantId": "rest-2",
+      "restaurantName": "بيتزيريا النور (تجريبي)",
+      "categoryId": "cat-pizza",
+      "name": "بيتزا كواترو فورماجي 4 أجبان",
+      "description": "مزيج الموزاريلا، جبن أزرق، غرويير، وشيدار ذائب على عجينة رقيقة مخبوزة على الحجر.",
+      "price": 12,
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 20
+    },
+    {
+      "id": "menu-8",
+      "restaurantId": "rest-2",
+      "restaurantName": "بيتزيريا النور (تجريبي)",
+      "categoryId": "cat-tacos",
+      "name": "طاكوس دجاج وصوص ألجيريان",
+      "description": "طاكوس محشي بقطع صدر دجاج مقلي، صوص جبن كريمية، فريت وهريسة وصوص ألجيريان.",
+      "price": 7.5,
+      "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 15
+    },
+    {
+      "id": "menu-9",
+      "restaurantId": "rest-2",
+      "restaurantName": "بيتزيريا النور (تجريبي)",
+      "categoryId": "cat-burger",
+      "name": "برغر كولني دوبل جبن ولحم",
+      "description": "شريحتين لحم بقري مفروم طازج، جبن شيدار دوبل، صوص كولني السرية، وخس وطماطم.",
+      "price": 8.5,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 14
+    },
+    {
+      "id": "menu-10",
+      "restaurantId": "rest-2",
+      "restaurantName": "بيتزيريا النور (تجريبي)",
+      "categoryId": "cat-pizza",
+      "name": "عرض العائلة 2 بيتزا كبار (تخفيض)",
+      "description": "2 بيتزا نبتون حجم عائلي كبير + قارورة مشروب غازي 1.5 لتر مثلجة.",
+      "price": 21,
+      "discountPrice": 25.5,
+      "isOffer": true,
+      "isPopular": false,
+      "image": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&w=600&q=80",
+      "isAvailable": true,
+      "preparationTimeMinutes": 22
+    },
+    {
+      "id": "menu-11",
+      "restaurantId": "rest-3",
+      "restaurantName": "كفتاجي وصحن البركة (تجريبي)",
+      "categoryId": "cat-kafteji",
+      "name": "صحن كفتاجي ملكي مشكل",
+      "description": "كفتاجي حار أصيل بالقرع والفلفل المقطع بالسكين مع بطاطا وعظام مقلية ورشة بقدونس وبصل.",
+      "price": 6,
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 12
+    },
+    {
+      "id": "menu-12",
+      "restaurantId": "rest-3",
+      "restaurantName": "كفتاجي وصحن البركة (تجريبي)",
+      "categoryId": "cat-kafteji",
+      "name": "صحن تونسي مشكل",
+      "description": "صحن تونسي مع سلطة خضراء، سلاطة مشوية، تن، زيتون، كبار، بطاطا مسلوقة وعظام مروبة.",
+      "price": 5.5,
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 10
+    },
+    {
+      "id": "menu-13",
+      "restaurantId": "rest-3",
+      "restaurantName": "كفتاجي وصحن البركة (تجريبي)",
+      "categoryId": "cat-kaskrout",
+      "name": "كسكروت كفتاجي وتن حار",
+      "description": "خبزة باڨات دافية محشية كفتاجي سخون مع تن وهريسة وفريت مقرمشة.",
+      "price": 3.5,
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 8
+    },
+    {
+      "id": "menu-14",
+      "restaurantId": "rest-4",
+      "restaurantName": "سناك ومقلوب الأندلس (تجريبي)",
+      "categoryId": "cat-tacos",
+      "name": "مقلوب تونسي سكالوب وجبن",
+      "description": "عجينة بيتزا رقيقة مخبوزة فالحين ومطوية على قطع سكالوب مشوي، صوص جبن وخضار.",
+      "price": 6.5,
+      "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 15
+    },
+    {
+      "id": "menu-15",
+      "restaurantId": "rest-4",
+      "restaurantName": "سناك ومقلوب الأندلس (تجريبي)",
+      "categoryId": "cat-chapati",
+      "name": "شباتي مهدية دوبل موزاريلا",
+      "description": "شباتي عريض محشي عجة تن وزيتون مع طبقة مضاعفة من جبن الموزاريلا السايح.",
+      "price": 5,
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 12
+    },
+    {
+      "id": "menu-16",
+      "restaurantId": "rest-5",
+      "restaurantName": "كافيه وعصائر الواحة (تجريبي)",
+      "categoryId": "cat-drinks",
+      "name": "سيتروناد تونسية طبيعية باللوز",
+      "description": "عصير ليمون تونسي طازج محضر يومياً ومزين بلوز مرحي وسكر موزون، منعش جداً.",
+      "price": 3,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 5
+    },
+    {
+      "id": "menu-17",
+      "restaurantId": "rest-5",
+      "restaurantName": "كافيه وعصائر الواحة (تجريبي)",
+      "categoryId": "cat-drinks",
+      "name": "عصير غلال طبيعي كوكتيل",
+      "description": "عصير فواكه موسمية طازجة (فريز، موز، برتقال، تفاح) بدون مواد حافظة.",
+      "price": 4.5,
+      "image": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 7
+    },
+    {
+      "id": "menu-18",
+      "restaurantId": "rest-5",
+      "restaurantName": "كافيه وعصائر الواحة (تجريبي)",
+      "categoryId": "cat-drinks",
+      "name": "مشروب غازي كانيت 33cl (بوڨا / كوكا / فانتا)",
+      "description": "كانيت باردة مثلجة حسب الاختيار (بوڨا سيدر، بوڨا بيضاء، كوكا كولا، فانتا).",
+      "price": 2,
+      "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=600&q=80",
+      "isPopular": false,
+      "isAvailable": true,
+      "preparationTimeMinutes": 2
+    },
+    {
+      "id": "menu-19",
+      "restaurantId": "rest-5",
+      "restaurantName": "كافيه وعصائر الواحة (تجريبي)",
+      "categoryId": "cat-drinks",
+      "name": "قارورة ماء معدني صافية 0.5 لتر",
+      "description": "ماء معدني طبيعي تونسي معبأ ومبرد.",
+      "price": 1,
+      "image": "https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=600&q=80",
+      "isPopular": false,
+      "isAvailable": true,
+      "preparationTimeMinutes": 1
+    },
+    {
+      "id": "menu-g1",
+      "restaurantId": "rest-grocery-1",
+      "restaurantName": "مغازة وبقالة النور (تجريبي)",
+      "categoryId": "cat-grocery",
+      "name": "قارورة زيت زيتون بكر بئر علي 1 لتر",
+      "description": "زيت زيتون تونسي بكر ممتاز عصرة أولى من بساتين بئر علي بن خليفة.",
+      "price": 24,
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 5
+    },
+    {
+      "id": "menu-g2",
+      "restaurantId": "rest-grocery-1",
+      "restaurantName": "مغازة وبقالة النور (تجريبي)",
+      "categoryId": "cat-grocery",
+      "name": "باك ماء معدني 6 قوارير × 1.5 لتر",
+      "description": "صندوق ماء معدني صافية طبيعي توصيل مباشر لباب الدار.",
+      "price": 5.4,
+      "image": "https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 5
+    },
+    {
+      "id": "menu-g3",
+      "restaurantId": "rest-grocery-1",
+      "restaurantName": "مغازة وبقالة النور (تجريبي)",
+      "categoryId": "cat-grocery",
+      "name": "قفة خضر طازجة يومية (3 كغ)",
+      "description": "طماطم، فلفل، بطاطا، بصل ومعدنوس طازج مقطوف صباحاً.",
+      "price": 8.5,
+      "discountPrice": 10,
+      "isOffer": true,
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80",
+      "isAvailable": true,
+      "preparationTimeMinutes": 8
+    },
+    {
+      "id": "menu-p1",
+      "restaurantId": "rest-pharmacy-1",
+      "restaurantName": "شبه صيدلية الأمل بئر علي (تجريبي)",
+      "categoryId": "cat-pharmacy",
+      "name": "علبة فيتامين C + زنك فوار (20 قرص)",
+      "description": "مكمل غذائي لدعم المناعة والنشاط اليومي بطعم البرتقال.",
+      "price": 14.5,
+      "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 5
+    },
+    {
+      "id": "menu-p2",
+      "restaurantId": "rest-pharmacy-1",
+      "restaurantName": "شبه صيدلية الأمل بئر علي (تجريبي)",
+      "categoryId": "cat-pharmacy",
+      "name": "حقيبة إسعافات أولية منزلية كاملة",
+      "description": "ضمادات معقمة، مطهر جروح، شاش طبي، ومقص إسعافات.",
+      "price": 19,
+      "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=600&q=80",
+      "isAvailable": true,
+      "preparationTimeMinutes": 5
+    },
+    {
+      "id": "menu-p3",
+      "restaurantId": "rest-pharmacy-1",
+      "restaurantName": "شبه صيدلية الأمل بئر علي (تجريبي)",
+      "categoryId": "cat-pharmacy",
+      "name": "كريم واقي شمس SPF 50+ للبشرة الحساسة",
+      "description": "حماية عالية من أشعة الشمس ومناسب لجميع أنواع البشرة.",
+      "price": 36,
+      "discountPrice": 42,
+      "isOffer": true,
+      "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80",
+      "isAvailable": true,
+      "preparationTimeMinutes": 5
+    },
+    {
+      "id": "menu-s1",
+      "restaurantId": "rest-shop-1",
+      "restaurantName": "متجر ومكتبة الياسمين (تجريبي)",
+      "categoryId": "cat-shop",
+      "name": "شاحن هاتف سريع USB-C 25W + كابل",
+      "description": "رأس شاحن سريع أصلي متوافق مع أندرويد وآيفون مع كابل مقوى.",
+      "price": 28,
+      "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80",
+      "isPopular": true,
+      "isAvailable": true,
+      "preparationTimeMinutes": 5
+    },
+    {
+      "id": "menu-s2",
+      "restaurantId": "rest-shop-1",
+      "restaurantName": "متجر ومكتبة الياسمين (تجريبي)",
+      "categoryId": "cat-shop",
+      "name": "باك أدوات مدرسية ومكتبية متكامل",
+      "description": "4 كراسات، أقلام جافة، مسطرة، ومقلمة قماشية عملية.",
+      "price": 16.5,
+      "image": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?auto=format&fit=crop&w=600&q=80",
+      "isAvailable": true,
+      "preparationTimeMinutes": 6
+    },
+    {
+      "id": "menu-1796288848018-38",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "categoryId": "cat-mlawi",
+      "name": "mmmmmmm",
+      "description": "llmm",
+      "price": 5,
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+      "isAvailable": true,
+      "preparationTimeMinutes": 15
+    },
+    {
+      "id": "menu-1796288883811-97",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "categoryId": "cat-mlawi",
+      "name": ",,,,,,,",
+      "description": ",,,,,,,,,",
+      "price": 5,
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+      "isAvailable": true,
+      "preparationTimeMinutes": 8888815
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-1796288980694-96",
+      "orderNumber": "KOU-6747",
+      "idempotencyKey": "user-demo-customer:a2831bde-338b-43f6-b1e4-5f5f3aaff0bb",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "storeType": "restaurant",
+      "items": [
+        {
+          "menuItemId": "menu-1796288883811-97",
+          "name": ",,,,,,,",
+          "price": 5,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "menuItemId": "menu-1796288848018-38",
+          "name": "mmmmmmm",
+          "price": 5,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 10,
+      "deliveryFee": 1.5,
+      "commissionAmount": 1.2,
+      "total": 11.5,
+      "status": "preparing",
+      "adminApprovalStatus": "approved",
+      "deliveryWorkflowStatus": "waiting_for_driver",
+      "deliveryNeighborhood": "حي النور",
+      "deliveryAddress": "شارع البيئة قرب جامع النور، بئر علي بن خليفة",
+      "customerNotes": "",
+      "paymentMethod": "cash_on_delivery",
+      "createdAt": "2026-12-03T09:09:40.694Z",
+      "updatedAt": "2026-12-03T09:12:14.946Z",
+      "statusHistory": [
+        {
+          "status": "pending_admin_approval",
+          "time": "2026-12-03T09:09:40.694Z",
+          "note": "تم تسجيل الطلب وإرسال كامل معلومات الزبون إلى الإدارة للمراجعة والاعتماد",
+          "actorId": "user-demo-customer",
+          "actorRole": "customer"
+        },
+        {
+          "status": "approved_by_admin",
+          "time": "2026-12-03T09:11:40.906Z",
+          "note": "تمت مراجعة الطلب واعتماده من طرف المسؤول (إدارة منصة كولني (بئر علي بن خليفة)) وإرساله إلى فاست فود بن خليفة (تجريبي)",
+          "actorId": "user-demo-admin",
+          "actorRole": "admin"
+        },
+        {
+          "status": "accepted",
+          "time": "2026-12-03T09:12:13.269Z",
+          "note": "قبل المتجر الطلب وبدأ في التجهيز",
+          "actorId": "user-demo-rest-1",
+          "actorRole": "restaurant"
+        },
+        {
+          "status": "preparing",
+          "time": "2026-12-03T09:12:14.946Z",
+          "note": "الطلب قيد التحضير الآن وجاهز قريباً للاستلام",
+          "actorId": "user-demo-rest-1",
+          "actorRole": "restaurant"
+        }
+      ],
+      "adminActionHistory": [
+        {
+          "action": "submitted",
+          "actorId": "user-demo-customer",
+          "actorName": "محمد الصالح بن عمارة",
+          "actorRole": "customer",
+          "time": "2026-12-03T09:09:40.694Z",
+          "note": "طلب جديد (KOU-6747) إلى فاست فود بن خليفة (تجريبي) بانتظار موافقة الإدارة"
+        },
+        {
+          "action": "approved",
+          "actorId": "user-demo-admin",
+          "actorName": "إدارة منصة كولني (بئر علي بن خليفة)",
+          "actorRole": "admin",
+          "time": "2026-12-03T09:11:40.906Z",
+          "note": "اعتماد إداري وإرسال الطلب إلى فاست فود بن خليفة (تجريبي)"
+        }
+      ],
+      "adminApprovedBy": "user-demo-admin",
+      "adminApprovedByName": "إدارة منصة كولني (بئر علي بن خليفة)",
+      "adminApprovedAt": "2026-12-03T09:11:40.906Z"
+    },
+    {
+      "id": "order-1796213057408-362",
+      "orderNumber": "KOU-8945",
+      "idempotencyKey": "user-1796213051532-146:93c7c1cf-24d8-45a0-b3de-7c4b88967199",
+      "customerId": "user-1796213051532-146",
+      "customerName": "kkkkkkkkk",
+      "customerPhone": "12345678",
+      "restaurantId": "rest-2",
+      "restaurantName": "بيتزيريا النور (تجريبي)",
+      "storeType": "restaurant",
+      "items": [
+        {
+          "menuItemId": "menu-7",
+          "name": "بيتزا كواترو فورماجي 4 أجبان",
+          "price": 12,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "menuItemId": "menu-8",
+          "name": "طاكوس دجاج وصوص ألجيريان",
+          "price": 7.5,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 39,
+      "deliveryFee": 1.5,
+      "commissionAmount": 4.68,
+      "total": 40.5,
+      "status": "preparing",
+      "adminApprovalStatus": "approved",
+      "deliveryWorkflowStatus": "waiting_for_driver",
+      "deliveryNeighborhood": "حي النور",
+      "deliveryAddress": "jj",
+      "customerNotes": "",
+      "paymentMethod": "cash_on_delivery",
+      "createdAt": "2026-12-02T12:04:17.408Z",
+      "updatedAt": "2026-12-02T12:05:39.914Z",
+      "statusHistory": [
+        {
+          "status": "pending_admin_approval",
+          "time": "2026-12-02T12:04:17.408Z",
+          "note": "تم تسجيل الطلب وإرسال كامل معلومات الزبون إلى الإدارة للمراجعة والاعتماد",
+          "actorId": "user-1796213051532-146",
+          "actorRole": "customer"
+        },
+        {
+          "status": "approved_by_admin",
+          "time": "2026-12-02T12:04:50.375Z",
+          "note": "تمت مراجعة الطلب واعتماده من طرف المسؤول (إدارة منصة كولني (بئر علي بن خليفة)) وإرساله إلى بيتزيريا النور (تجريبي)",
+          "actorId": "user-demo-admin",
+          "actorRole": "admin"
+        },
+        {
+          "status": "accepted",
+          "time": "2026-12-02T12:05:38.139Z",
+          "note": "قبل المتجر الطلب وبدأ في التجهيز",
+          "actorId": "user-demo-rest-2",
+          "actorRole": "restaurant"
+        },
+        {
+          "status": "preparing",
+          "time": "2026-12-02T12:05:39.914Z",
+          "note": "الطلب قيد التحضير الآن وجاهز قريباً للاستلام",
+          "actorId": "user-demo-rest-2",
+          "actorRole": "restaurant"
+        }
+      ],
+      "adminActionHistory": [
+        {
+          "action": "submitted",
+          "actorId": "user-1796213051532-146",
+          "actorName": "kkkkkkkkk",
+          "actorRole": "customer",
+          "time": "2026-12-02T12:04:17.408Z",
+          "note": "طلب جديد (KOU-8945) إلى بيتزيريا النور (تجريبي) بانتظار موافقة الإدارة"
+        },
+        {
+          "action": "approved",
+          "actorId": "user-demo-admin",
+          "actorName": "إدارة منصة كولني (بئر علي بن خليفة)",
+          "actorRole": "admin",
+          "time": "2026-12-02T12:04:50.375Z",
+          "note": "اعتماد إداري وإرسال الطلب إلى بيتزيريا النور (تجريبي)"
+        }
+      ],
+      "adminApprovedBy": "user-demo-admin",
+      "adminApprovedByName": "إدارة منصة كولني (بئر علي بن خليفة)",
+      "adminApprovedAt": "2026-12-02T12:04:50.375Z"
+    },
+    {
+      "id": "order-demo-pending-admin",
+      "orderNumber": "KOU-5091",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "storeType": "restaurant",
+      "items": [
+        {
+          "menuItemId": "menu-3",
+          "name": "شباتي تونسي أصيل",
+          "price": 4.2,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 8.4,
+      "deliveryFee": 1.5,
+      "commissionAmount": 1.008,
+      "total": 9.9,
+      "status": "preparing",
+      "adminApprovalStatus": "approved",
+      "deliveryWorkflowStatus": "waiting_for_driver",
+      "deliveryNeighborhood": "حي الاستقلال",
+      "deliveryAddress": "قرب المدرسة الإعدادية، بئر علي بن خليفة",
+      "customerNotes": "رجاءً شباتي محمر جيداً",
+      "paymentMethod": "cash_on_delivery",
+      "createdAt": "2026-12-01T13:36:56.130Z",
+      "updatedAt": "2026-12-03T09:12:57.343Z",
+      "statusHistory": [
+        {
+          "status": "pending_admin_approval",
+          "time": "2026-12-01T13:36:56.130Z",
+          "note": "تم تسجيل الطلب وبانتظار مراجعة واعتماد الإدارة قبل إرساله للمتجر",
+          "actorId": "user-demo-customer",
+          "actorRole": "customer"
+        },
+        {
+          "status": "approved_by_admin",
+          "time": "2026-12-02T12:00:38.577Z",
+          "note": "تمت مراجعة الطلب واعتماده من طرف المسؤول (إدارة منصة كولني (بئر علي بن خليفة)) وإرساله إلى فاست فود بن خليفة (تجريبي)",
+          "actorId": "user-demo-admin",
+          "actorRole": "admin"
+        },
+        {
+          "status": "accepted",
+          "time": "2026-12-03T09:12:56.062Z",
+          "note": "قبل المتجر الطلب وبدأ في التجهيز",
+          "actorId": "user-demo-rest-1",
+          "actorRole": "restaurant"
+        },
+        {
+          "status": "preparing",
+          "time": "2026-12-03T09:12:57.343Z",
+          "note": "الطلب قيد التحضير الآن وجاهز قريباً للاستلام",
+          "actorId": "user-demo-rest-1",
+          "actorRole": "restaurant"
+        }
+      ],
+      "adminActionHistory": [
+        {
+          "action": "submitted",
+          "actorId": "user-demo-customer",
+          "actorName": "محمد الصالح بن عمارة",
+          "actorRole": "customer",
+          "time": "2026-12-01T13:36:56.130Z",
+          "note": "بانتظار مراجعة واعتماد الإدارة"
+        },
+        {
+          "action": "approved",
+          "actorId": "user-demo-admin",
+          "actorName": "إدارة منصة كولني (بئر علي بن خليفة)",
+          "actorRole": "admin",
+          "time": "2026-12-02T12:00:38.577Z",
+          "note": "اعتماد إداري وإرسال الطلب إلى فاست فود بن خليفة (تجريبي)"
+        }
+      ],
+      "adminApprovedBy": "user-demo-admin",
+      "adminApprovedByName": "إدارة منصة كولني (بئر علي بن خليفة)",
+      "adminApprovedAt": "2026-12-02T12:00:38.577Z"
+    },
+    {
+      "id": "order-demo-1",
+      "orderNumber": "KOU-1042",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "courierId": "user-demo-delivery",
+      "courierName": "أنور الطرابلسي (Livreur Anouar)",
+      "restaurantId": "rest-1",
+      "restaurantName": "فاست فود بن خليفة (تجريبي)",
+      "storeType": "restaurant",
+      "items": [
+        {
+          "menuItemId": "menu-1",
+          "name": "ملاوي تن وعظمة وجبن",
+          "price": 3.8,
+          "quantity": 2,
+          "notes": "كثر الهريسة العربي وعيشك"
+        },
+        {
+          "menuItemId": "menu-18",
+          "name": "مشروب غازي كانيت 33cl",
+          "price": 2,
+          "quantity": 1,
+          "notes": "بوڨا سيدر باردة"
+        }
+      ],
+      "subtotal": 9.6,
+      "deliveryFee": 1.5,
+      "commissionAmount": 1.152,
+      "total": 11.1,
+      "status": "delivering",
+      "adminApprovalStatus": "approved",
+      "adminApprovedAt": "2026-12-01T13:15:56.130Z",
+      "deliveryWorkflowStatus": "on_the_way",
+      "deliveryNeighborhood": "حي النور",
+      "deliveryAddress": "شارع البيئة قرب جامع النور، بئر علي بن خليفة",
+      "customerNotes": "الرجاء الاتصال قبل الوصول بـ 5 دقائق",
+      "paymentMethod": "cash_on_delivery",
+      "createdAt": "2026-12-01T13:14:56.130Z",
+      "updatedAt": "2026-12-01T13:34:56.130Z",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "time": "2026-12-01T13:14:56.130Z",
+          "note": "تم تسجيل الطلب في كولني بنجاح"
+        },
+        {
+          "status": "accepted",
+          "time": "2026-12-01T13:17:56.130Z",
+          "note": "تمت موافقة الإدارة والمطعم على الطلب"
+        },
+        {
+          "status": "preparing",
+          "time": "2026-12-01T13:21:56.130Z",
+          "note": "الأكل سخون قاعد يطيب على الطاجين"
+        },
+        {
+          "status": "delivering",
+          "time": "2026-12-01T13:34:56.130Z",
+          "note": "استلم عامل التوصيل (أنور) الوجبة وهو في الطريق إليك الآن 🛵"
+        }
+      ],
+      "adminActionHistory": [
+        {
+          "action": "submitted",
+          "actorId": "user-demo-customer",
+          "actorName": "محمد الصالح بن عمارة",
+          "actorRole": "customer",
+          "time": "2026-12-01T13:14:56.130Z",
+          "note": "تم تسجيل الطلب"
+        },
+        {
+          "action": "approved",
+          "actorId": "user-demo-admin",
+          "actorName": "إدارة منصة كولني",
+          "actorRole": "admin",
+          "time": "2026-12-01T13:15:56.130Z",
+          "note": "تم اعتماد الطلب وإرساله للمتجر"
+        }
+      ]
+    },
+    {
+      "id": "order-demo-2",
+      "orderNumber": "KOU-2088",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "restaurantId": "rest-2",
+      "restaurantName": "بيتزيريا النور (تجريبي)",
+      "storeType": "restaurant",
+      "items": [
+        {
+          "menuItemId": "menu-6",
+          "name": "بيتزا نبتون تونة وزيتون",
+          "price": 9.5,
+          "quantity": 1,
+          "notes": "صلصة طماطم خفيفة وزيتون زيادة"
+        },
+        {
+          "menuItemId": "menu-18",
+          "name": "مشروب غازي كانيت 33cl",
+          "price": 2,
+          "quantity": 1,
+          "notes": "كوكا كولا مثلجة"
+        }
+      ],
+      "subtotal": 11.5,
+      "deliveryFee": 1.5,
+      "commissionAmount": 1.38,
+      "total": 13,
+      "status": "preparing",
+      "adminApprovalStatus": "approved",
+      "adminApprovedAt": "2026-12-01T13:30:56.130Z",
+      "deliveryWorkflowStatus": "waiting_for_driver",
+      "deliveryNeighborhood": "وسط المدينة (شارع الحبيب بورقيبة)",
+      "deliveryAddress": "نهج الحبيب بورقيبة قرب البلدية، بئر علي بن خليفة",
+      "customerNotes": "دار باللون الأبيض مع باب حديدي أزرق",
+      "paymentMethod": "cash_on_delivery",
+      "createdAt": "2026-12-01T13:29:56.130Z",
+      "updatedAt": "2026-12-01T13:34:56.130Z",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "time": "2026-12-01T13:29:56.130Z",
+          "note": "تم تسجيل الطلب في كولني بنجاح"
+        },
+        {
+          "status": "preparing",
+          "time": "2026-12-01T13:34:56.130Z",
+          "note": "البيتزا في الفرن وتجهز قريباً للاستلام"
+        }
+      ],
+      "adminActionHistory": [
+        {
+          "action": "submitted",
+          "actorId": "user-demo-customer",
+          "actorName": "محمد الصالح بن عمارة",
+          "actorRole": "customer",
+          "time": "2026-12-01T13:29:56.130Z",
+          "note": "تم تسجيل الطلب"
+        },
+        {
+          "action": "approved",
+          "actorId": "user-demo-admin",
+          "actorName": "إدارة منصة كولني",
+          "actorRole": "admin",
+          "time": "2026-12-01T13:30:56.130Z",
+          "note": "تم اعتماد الطلب وإرساله للمتجر"
+        }
+      ]
+    },
+    {
+      "id": "order-demo-3",
+      "orderNumber": "KOU-3120",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "courierId": "user-demo-delivery",
+      "courierName": "أنور الطرابلسي (Livreur Anouar)",
+      "restaurantId": "rest-3",
+      "restaurantName": "كفتاجي وصحن البركة (تجريبي)",
+      "storeType": "restaurant",
+      "items": [
+        {
+          "menuItemId": "menu-11",
+          "name": "صحن كفتاجي ملكي مشكل",
+          "price": 6,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-12",
+          "name": "صحن تونسي مشكل",
+          "price": 5.5,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 11.5,
+      "deliveryFee": 1.5,
+      "commissionAmount": 1.38,
+      "total": 13,
+      "status": "delivered",
+      "adminApprovalStatus": "approved",
+      "adminApprovedAt": "2026-12-01T11:41:56.130Z",
+      "deliveryWorkflowStatus": "delivered",
+      "deliveryNeighborhood": "بئر علي القديمة",
+      "deliveryAddress": "حذا السوق الأسبوعي، بئر علي بن خليفة",
+      "paymentMethod": "cash_on_delivery",
+      "createdAt": "2026-12-01T11:39:56.130Z",
+      "updatedAt": "2026-12-01T12:09:56.130Z",
+      "statusHistory": [
+        {
+          "status": "delivered",
+          "time": "2026-12-01T12:09:56.130Z",
+          "note": "تم تسليم الوجبة بنجاح واستخلاص 13.000 د.ت كاش."
+        }
+      ],
+      "adminActionHistory": [
+        {
+          "action": "submitted",
+          "actorId": "user-demo-customer",
+          "actorName": "محمد الصالح بن عمارة",
+          "actorRole": "customer",
+          "time": "2026-12-01T11:39:56.130Z",
+          "note": "تم تسجيل الطلب"
+        },
+        {
+          "action": "approved",
+          "actorId": "user-demo-admin",
+          "actorName": "إدارة منصة كولني",
+          "actorRole": "admin",
+          "time": "2026-12-01T11:41:56.130Z",
+          "note": "تم اعتماد الطلب وإرساله للمتجر"
+        }
+      ]
+    },
+    {
+      "id": "order-demo-4",
+      "orderNumber": "KOU-4155",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "courierId": "user-demo-delivery-2",
+      "courierName": "حسام الخليفي (Livreur Houssem)",
+      "restaurantId": "rest-4",
+      "restaurantName": "سناك ومقلوب الأندلس (تجريبي)",
+      "storeType": "restaurant",
+      "items": [
+        {
+          "menuItemId": "menu-14",
+          "name": "مقلوب تونسي سكالوب وجبن",
+          "price": 6.5,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 13,
+      "deliveryFee": 1.5,
+      "commissionAmount": 1.56,
+      "total": 14.5,
+      "status": "delivered",
+      "adminApprovalStatus": "approved",
+      "adminApprovedAt": "2026-12-01T11:11:56.130Z",
+      "deliveryWorkflowStatus": "delivered",
+      "deliveryNeighborhood": "حي الخضراء",
+      "deliveryAddress": "طريق صفاقس كلم 1، بئر علي بن خليفة",
+      "paymentMethod": "cash_on_delivery",
+      "createdAt": "2026-12-01T11:09:56.130Z",
+      "updatedAt": "2026-12-01T11:49:56.130Z",
+      "statusHistory": [
+        {
+          "status": "delivered",
+          "time": "2026-12-01T11:49:56.130Z",
+          "note": "تم تسليم الوجبة واستخلاص 14.500 د.ت كاش."
+        }
+      ],
+      "adminActionHistory": [
+        {
+          "action": "submitted",
+          "actorId": "user-demo-customer",
+          "actorName": "محمد الصالح بن عمارة",
+          "actorRole": "customer",
+          "time": "2026-12-01T11:09:56.130Z",
+          "note": "تم تسجيل الطلب"
+        },
+        {
+          "action": "approved",
+          "actorId": "user-demo-admin",
+          "actorName": "إدارة منصة كولني",
+          "actorRole": "admin",
+          "time": "2026-12-01T11:11:56.130Z",
+          "note": "تم اعتماد الطلب وإرساله للمتجر"
+        }
+      ]
+    }
+  ],
+  "payouts": [
+    {
+      "id": "payout-seed-1",
+      "recipientId": "user-demo-delivery",
+      "recipientName": "أنور الطرابلسي (Livreur Anouar)",
+      "recipientRole": "delivery",
+      "amount": 12,
+      "note": "مستحقات التوصيل الأسبوعية - دفعة 1",
+      "status": "paid",
+      "createdAt": "2026-11-29T13:39:56.130Z"
+    },
+    {
+      "id": "payout-seed-2",
+      "recipientId": "rest-1",
+      "recipientName": "فاست فود بن خليفة (تجريبي)",
+      "recipientRole": "restaurant",
+      "amount": 45.2,
+      "note": "تحويل صافي مبيعات المطعم بعد خصم العمولة",
+      "status": "paid",
+      "createdAt": "2026-11-28T13:39:56.130Z"
+    }
+  ],
+  "supportTickets": [
+    {
+      "id": "ticket-1796298089710-33",
+      "ticketNumber": "SUP-306",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "category": "order",
+      "subject": ";;;",
+      "message": "lllll",
+      "status": "open",
+      "createdAt": "2026-12-03T11:41:29.710Z",
+      "updatedAt": "2026-12-03T11:41:29.710Z"
+    },
+    {
+      "id": "ticket-seed-1",
+      "ticketNumber": "SUP-304",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "category": "delivery",
+      "subject": "استفسار حول التوصيل لعمادة وادي الشيخ",
+      "message": "هل التوصيل متاح إلى وادي الشيخ بعد الساعة الثامنة مساءً؟",
+      "status": "resolved",
+      "adminReply": "نعم، خدمة التوصيل متوفرة يومياً حتى الساعة 23:30 لعمادات بئر علي بن خليفة.",
+      "createdAt": "2026-11-30T13:39:56.130Z",
+      "updatedAt": "2026-11-30T17:39:56.130Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1796298089710-493",
+      "targetRole": "admin",
+      "title": "💬 تذكرة دعم جديدة (SUP-306)",
+      "titleFr": "💬 Nouveau ticket support (SUP-306)",
+      "message": "محمد الصالح بن عمارة: ;;;",
+      "messageFr": "محمد الصالح بن عمارة : ;;;",
+      "type": "system",
+      "isRead": false,
+      "createdAt": "2026-12-03T11:41:29.710Z"
+    },
+    {
+      "id": "notif-1796289176062-892",
+      "targetRole": "delivery",
+      "title": "🛵 طلب معتمد وجاهز قريباً (KOU-5091)",
+      "titleFr": "🛵 Course disponible (KOU-5091)",
+      "message": "طلب KOU-5091 لدى فاست فود بن خليفة (تجريبي) متجه إلى حي الاستقلال.",
+      "messageFr": "Commande KOU-5091 chez فاست فود بن خليفة (تجريبي) vers حي الاستقلال.",
+      "type": "pickup_ready",
+      "orderId": "order-demo-pending-admin",
+      "orderNumber": "KOU-5091",
+      "isRead": false,
+      "createdAt": "2026-12-03T09:12:56.062Z"
+    },
+    {
+      "id": "notif-1796289176062-857",
+      "userId": "user-demo-customer",
+      "title": "تم قبول طلبك من المتجر ✅",
+      "titleFr": "Commande acceptée par le commerce ✅",
+      "message": "وافق فاست فود بن خليفة (تجريبي) على طلبك KOU-5091 وبدأ في التجهيز.",
+      "messageFr": "فاست فود بن خليفة (تجريبي) a accepté votre commande KOU-5091.",
+      "type": "order_status",
+      "orderId": "order-demo-pending-admin",
+      "orderNumber": "KOU-5091",
+      "isRead": false,
+      "createdAt": "2026-12-03T09:12:56.062Z"
+    },
+    {
+      "id": "notif-1796289133269-343",
+      "targetRole": "delivery",
+      "title": "🛵 طلب معتمد وجاهز قريباً (KOU-6747)",
+      "titleFr": "🛵 Course disponible (KOU-6747)",
+      "message": "طلب KOU-6747 لدى فاست فود بن خليفة (تجريبي) متجه إلى حي النور.",
+      "messageFr": "Commande KOU-6747 chez فاست فود بن خليفة (تجريبي) vers حي النور.",
+      "type": "pickup_ready",
+      "orderId": "order-1796288980694-96",
+      "orderNumber": "KOU-6747",
+      "isRead": false,
+      "createdAt": "2026-12-03T09:12:13.269Z"
+    },
+    {
+      "id": "notif-1796289133269-819",
+      "userId": "user-demo-customer",
+      "title": "تم قبول طلبك من المتجر ✅",
+      "titleFr": "Commande acceptée par le commerce ✅",
+      "message": "وافق فاست فود بن خليفة (تجريبي) على طلبك KOU-6747 وبدأ في التجهيز.",
+      "messageFr": "فاست فود بن خليفة (تجريبي) a accepté votre commande KOU-6747.",
+      "type": "order_status",
+      "orderId": "order-1796288980694-96",
+      "orderNumber": "KOU-6747",
+      "isRead": false,
+      "createdAt": "2026-12-03T09:12:13.269Z"
+    },
+    {
+      "id": "notif-1796289100906-295",
+      "userId": "user-demo-customer",
+      "title": "تم اعتماد طلبك (KOU-6747) ✅",
+      "titleFr": "Commande approuvée (KOU-6747) ✅",
+      "message": "تمت الموافقة على طلبك KOU-6747 وإرساله إلى فاست فود بن خليفة (تجريبي) للتحضير.",
+      "messageFr": "Votre commande KOU-6747 a été approuvée par l'administration et envoyée à فاست فود بن خليفة (تجريبي).",
+      "type": "order_status",
+      "orderId": "order-1796288980694-96",
+      "orderNumber": "KOU-6747",
+      "isRead": false,
+      "createdAt": "2026-12-03T09:11:40.906Z"
+    },
+    {
+      "id": "notif-1796289100906-121",
+      "restaurantId": "rest-1",
+      "targetRole": "restaurant",
+      "title": "🔔 طلب جديد معتمد من الإدارة (KOU-6747)",
+      "titleFr": "🔔 Nouvelle commande approuvée (KOU-6747)",
+      "message": "طلب جديد معتمد بقيمة 10.000 د.ت وصل لمتجرك وبانتظار القبول والتحضير.",
+      "messageFr": "Commande KOU-6747 approuvée (10.000 TND) prête à être acceptée.",
+      "type": "new_order",
+      "orderId": "order-1796288980694-96",
+      "orderNumber": "KOU-6747",
+      "isRead": false,
+      "createdAt": "2026-12-03T09:11:40.906Z"
+    },
+    {
+      "id": "notif-1796288980694-551",
+      "targetRole": "admin",
+      "title": "طلب جديد بانتظار المراجعة والاعتماد (KOU-6747)",
+      "titleFr": "Nouvelle commande à vérifier (KOU-6747)",
+      "message": "الزبون محمد الصالح بن عمارة (98123456) طلب من فاست فود بن خليفة (تجريبي) بقيمة 11.500 د.ت — بانتظار اعتمادك قبل إرساله للمتجر.",
+      "messageFr": "Client محمد الصالح بن عمارة (98123456) — فاست فود بن خليفة (تجريبي) (11.500 TND). En attente de validation.",
+      "type": "new_order",
+      "orderId": "order-1796288980694-96",
+      "orderNumber": "KOU-6747",
+      "isRead": false,
+      "createdAt": "2026-12-03T09:09:40.694Z"
+    },
+    {
+      "id": "notif-1796288980694-225",
+      "userId": "user-demo-customer",
+      "title": "تم استلام طلبك (KOU-6747) — بانتظار الإدارة",
+      "titleFr": "Commande KOU-6747 soumise — en attente de validation",
+      "message": "Your order has been submitted and is waiting for administration approval. (طلب رقم KOU-6747)",
+      "messageFr": "Votre commande KOU-6747 a été soumise et attend l'approbation de l'administration.",
+      "type": "order_status",
+      "orderId": "order-1796288980694-96",
+      "orderNumber": "KOU-6747",
+      "isRead": false,
+      "createdAt": "2026-12-03T09:09:40.694Z"
+    },
+    {
+      "id": "notif-1796213138139-114",
+      "targetRole": "delivery",
+      "title": "🛵 طلب معتمد وجاهز قريباً (KOU-8945)",
+      "titleFr": "🛵 Course disponible (KOU-8945)",
+      "message": "طلب KOU-8945 لدى بيتزيريا النور (تجريبي) متجه إلى حي النور.",
+      "messageFr": "Commande KOU-8945 chez بيتزيريا النور (تجريبي) vers حي النور.",
+      "type": "pickup_ready",
+      "orderId": "order-1796213057408-362",
+      "orderNumber": "KOU-8945",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:05:38.139Z"
+    },
+    {
+      "id": "notif-1796213138139-116",
+      "userId": "user-1796213051532-146",
+      "title": "تم قبول طلبك من المتجر ✅",
+      "titleFr": "Commande acceptée par le commerce ✅",
+      "message": "وافق بيتزيريا النور (تجريبي) على طلبك KOU-8945 وبدأ في التجهيز.",
+      "messageFr": "بيتزيريا النور (تجريبي) a accepté votre commande KOU-8945.",
+      "type": "order_status",
+      "orderId": "order-1796213057408-362",
+      "orderNumber": "KOU-8945",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:05:38.139Z"
+    },
+    {
+      "id": "notif-1796213090375-868",
+      "userId": "user-1796213051532-146",
+      "title": "تم اعتماد طلبك (KOU-8945) ✅",
+      "titleFr": "Commande approuvée (KOU-8945) ✅",
+      "message": "تمت الموافقة على طلبك KOU-8945 وإرساله إلى بيتزيريا النور (تجريبي) للتحضير.",
+      "messageFr": "Votre commande KOU-8945 a été approuvée par l'administration et envoyée à بيتزيريا النور (تجريبي).",
+      "type": "order_status",
+      "orderId": "order-1796213057408-362",
+      "orderNumber": "KOU-8945",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:04:50.375Z"
+    },
+    {
+      "id": "notif-1796213090375-708",
+      "restaurantId": "rest-2",
+      "targetRole": "restaurant",
+      "title": "🔔 طلب جديد معتمد من الإدارة (KOU-8945)",
+      "titleFr": "🔔 Nouvelle commande approuvée (KOU-8945)",
+      "message": "طلب جديد معتمد بقيمة 39.000 د.ت وصل لمتجرك وبانتظار القبول والتحضير.",
+      "messageFr": "Commande KOU-8945 approuvée (39.000 TND) prête à être acceptée.",
+      "type": "new_order",
+      "orderId": "order-1796213057408-362",
+      "orderNumber": "KOU-8945",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:04:50.375Z"
+    },
+    {
+      "id": "notif-1796213057408-278",
+      "targetRole": "admin",
+      "title": "طلب جديد بانتظار المراجعة والاعتماد (KOU-8945)",
+      "titleFr": "Nouvelle commande à vérifier (KOU-8945)",
+      "message": "الزبون kkkkkkkkk (12345678) طلب من بيتزيريا النور (تجريبي) بقيمة 40.500 د.ت — بانتظار اعتمادك قبل إرساله للمتجر.",
+      "messageFr": "Client kkkkkkkkk (12345678) — بيتزيريا النور (تجريبي) (40.500 TND). En attente de validation.",
+      "type": "new_order",
+      "orderId": "order-1796213057408-362",
+      "orderNumber": "KOU-8945",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:04:17.408Z"
+    },
+    {
+      "id": "notif-1796213057408-758",
+      "userId": "user-1796213051532-146",
+      "title": "تم استلام طلبك (KOU-8945) — بانتظار الإدارة",
+      "titleFr": "Commande KOU-8945 soumise — en attente de validation",
+      "message": "Your order has been submitted and is waiting for administration approval. (طلب رقم KOU-8945)",
+      "messageFr": "Votre commande KOU-8945 a été soumise et attend l'approbation de l'administration.",
+      "type": "order_status",
+      "orderId": "order-1796213057408-362",
+      "orderNumber": "KOU-8945",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:04:17.408Z"
+    },
+    {
+      "id": "notif-1796212838578-231",
+      "userId": "user-demo-customer",
+      "title": "تم اعتماد طلبك (KOU-5091) ✅",
+      "titleFr": "Commande approuvée (KOU-5091) ✅",
+      "message": "تمت الموافقة على طلبك KOU-5091 وإرساله إلى فاست فود بن خليفة (تجريبي) للتحضير.",
+      "messageFr": "Votre commande KOU-5091 a été approuvée par l'administration et envoyée à فاست فود بن خليفة (تجريبي).",
+      "type": "order_status",
+      "orderId": "order-demo-pending-admin",
+      "orderNumber": "KOU-5091",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:00:38.578Z"
+    },
+    {
+      "id": "notif-1796212838577-780",
+      "restaurantId": "rest-1",
+      "targetRole": "restaurant",
+      "title": "🔔 طلب جديد معتمد من الإدارة (KOU-5091)",
+      "titleFr": "🔔 Nouvelle commande approuvée (KOU-5091)",
+      "message": "طلب جديد معتمد بقيمة 8.400 د.ت وصل لمتجرك وبانتظار القبول والتحضير.",
+      "messageFr": "Commande KOU-5091 approuvée (8.400 TND) prête à être acceptée.",
+      "type": "new_order",
+      "orderId": "order-demo-pending-admin",
+      "orderNumber": "KOU-5091",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:00:38.578Z"
+    },
+    {
+      "id": "notif-seed-1",
+      "userId": "user-demo-customer",
+      "title": "🛵 عامل التوصيل في الطريق إليك الآن",
+      "titleFr": "🛵 Votre livreur est en route",
+      "message": "عامل التوصيل أنور استلم طلبك KOU-1042 من فاست فود بن خليفة وهو في الطريق إلى حي النور.",
+      "messageFr": "Le livreur Anouar a récupéré votre commande KOU-1042 et se dirige vers votre adresse.",
+      "type": "delivering",
+      "orderId": "order-demo-1",
+      "orderNumber": "KOU-1042",
+      "isRead": false,
+      "createdAt": "2026-12-01T13:34:56.130Z"
+    },
+    {
+      "id": "notif-seed-2",
+      "restaurantId": "rest-1",
+      "targetRole": "restaurant",
+      "title": "🔔 طلب جديد وارد KOU-1042",
+      "titleFr": "🔔 Nouvelle commande reçue KOU-1042",
+      "message": "طلب جديد بقيمة صافية 9.600 د.ت تم إعداده وتسليمه لعامل التوصيل بنجاح.",
+      "messageFr": "Nouvelle commande d'un montant net de 9.600 TND transmise au livreur.",
+      "type": "new_order",
+      "orderId": "order-demo-1",
+      "orderNumber": "KOU-1042",
+      "isRead": true,
+      "createdAt": "2026-12-01T13:14:56.130Z"
+    },
+    {
+      "id": "notif-seed-3",
+      "targetRole": "delivery",
+      "title": "🛵 مهمة توصيل متاحة KOU-2088",
+      "titleFr": "🛵 Nouvelle course disponible KOU-2088",
+      "message": "طلب جديد جاهز في بيتزيريا النور للتوصيل إلى وسط المدينة.",
+      "messageFr": "Nouvelle commande prête chez Pizzeria Ennour vers le centre-ville.",
+      "type": "pickup_ready",
+      "orderId": "order-demo-2",
+      "orderNumber": "KOU-2088",
+      "isRead": false,
+      "createdAt": "2026-12-01T13:33:56.130Z"
+    },
+    {
+      "id": "notif-seed-4",
+      "targetRole": "admin",
+      "title": "⚡ طلب جديد بانتظار الاعتماد (KOU-5091)",
+      "titleFr": "⚡ Nouvelle commande en attente d'approbation (KOU-5091)",
+      "message": "طلب KOU-5091 بقيمة 9.900 د.ت بانتظار مراجعة واعتماد الإدارة.",
+      "messageFr": "Commande KOU-5091 (9.900 TND) en attente d'approbation administrative.",
+      "type": "system",
+      "orderId": "order-demo-pending-admin",
+      "orderNumber": "KOU-5091",
+      "isRead": false,
+      "createdAt": "2026-12-01T13:36:56.130Z"
+    }
+  ],
+  "settings": {
+    "defaultDeliveryFee": 1.5,
+    "minOrderAmount": 4,
+    "defaultCommissionRate": 12,
+    "allowNewRegistrations": true,
+    "supportPhone": "74123456",
+    "announcement": "مرحباً بكم في كولني! توصيل المطاعم، البقالة، الصيدليات والمتاجر في بئر علي بن خليفة 🛵",
+    "city": "بئر علي بن خليفة"
+  }
+}

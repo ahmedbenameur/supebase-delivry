@@ -1,0 +1,6 @@
+{
+  "name": "كولني - Koulni | توصيل الأكل في بئر علي بن خليفة",
+  "description": "تطبيق كولني لطلب وتوصيل أشهى المأكولات التونسية السريعة والوجبات حصرياً في معتمدية بئر علي بن خليفة، صفاقس.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
