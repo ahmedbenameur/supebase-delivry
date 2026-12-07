@@ -160,7 +160,7 @@
     }
   ],
   "tokens": {
-    "dXNlci1kZW1vLWN1c3RvbWVyOjE3OTYyOTIyNzQxNDc6NmNhMWU1MmE3YmI3YTQ0ODUyNDM4YTVh": "user-demo-customer"
+    "dXNlci1kZW1vLWRlbGl2ZXJ5OjE3OTY1NTQ5MTg2NDc6OTM0YTU1MTczYmM2MTc4ODA1MDgwYmYy": "user-demo-delivery"
   },
   "categories": [
     {
@@ -821,6 +821,119 @@
   ],
   "orders": [
     {
+      "id": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "idempotencyKey": "user-demo-customer:d6218034-e663-46d4-ab03-2d827c1f1bb1",
+      "customerId": "user-demo-customer",
+      "customerName": "محمد الصالح بن عمارة",
+      "customerPhone": "98123456",
+      "restaurantId": "rest-2",
+      "restaurantName": "بيتزيريا النور (تجريبي)",
+      "storeType": "restaurant",
+      "items": [
+        {
+          "menuItemId": "menu-7",
+          "name": "بيتزا كواترو فورماجي 4 أجبان",
+          "price": 12,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "menuItemId": "menu-6",
+          "name": "بيتزا نبتون تونة وزيتون",
+          "price": 9.5,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 21.5,
+      "deliveryFee": 1.5,
+      "commissionAmount": 2.58,
+      "total": 23,
+      "status": "delivered",
+      "adminApprovalStatus": "approved",
+      "deliveryWorkflowStatus": "delivered",
+      "deliveryNeighborhood": "حي النور",
+      "deliveryAddress": "شارع البيئة قرب جامع النور، بئر علي بن خليفة",
+      "customerNotes": "",
+      "paymentMethod": "cash_on_delivery",
+      "createdAt": "2026-12-06T10:57:58.482Z",
+      "updatedAt": "2026-12-06T11:02:20.403Z",
+      "statusHistory": [
+        {
+          "status": "pending_admin_approval",
+          "time": "2026-12-06T10:57:58.482Z",
+          "note": "تم تسجيل الطلب وإرسال كامل معلومات الزبون إلى الإدارة للمراجعة والاعتماد",
+          "actorId": "user-demo-customer",
+          "actorRole": "customer"
+        },
+        {
+          "status": "approved_by_admin",
+          "time": "2026-12-06T10:58:25.429Z",
+          "note": "تمت مراجعة الطلب واعتماده من طرف المسؤول (إدارة منصة كولني (بئر علي بن خليفة)) وإرساله إلى بيتزيريا النور (تجريبي)",
+          "actorId": "user-demo-admin",
+          "actorRole": "admin"
+        },
+        {
+          "status": "accepted",
+          "time": "2026-12-06T10:59:26.083Z",
+          "note": "قبل المتجر الطلب وبدأ في التجهيز",
+          "actorId": "user-demo-rest-2",
+          "actorRole": "restaurant"
+        },
+        {
+          "status": "preparing",
+          "time": "2026-12-06T10:59:28.548Z",
+          "note": "الطلب قيد التحضير الآن وجاهز قريباً للاستلام",
+          "actorId": "user-demo-rest-2",
+          "actorRole": "restaurant"
+        },
+        {
+          "status": "delivering",
+          "time": "2026-12-06T11:02:11.459Z",
+          "note": "قبل عامل التوصيل (أنور) المهمة وهو متجه للمتجر للاستلام"
+        },
+        {
+          "status": "delivering",
+          "time": "2026-12-06T11:02:15.260Z",
+          "note": "تم الاستلام من بيتزيريا النور (تجريبي)"
+        },
+        {
+          "status": "delivering",
+          "time": "2026-12-06T11:02:18.796Z",
+          "note": "عامل التوصيل في الطريق إلى حي النور"
+        },
+        {
+          "status": "delivered",
+          "time": "2026-12-06T11:02:20.403Z",
+          "note": "تم التسليم بنجاح واستخلاص 23.000 د.ت كاش."
+        }
+      ],
+      "adminActionHistory": [
+        {
+          "action": "submitted",
+          "actorId": "user-demo-customer",
+          "actorName": "محمد الصالح بن عمارة",
+          "actorRole": "customer",
+          "time": "2026-12-06T10:57:58.482Z",
+          "note": "طلب جديد (KOU-7793) إلى بيتزيريا النور (تجريبي) بانتظار موافقة الإدارة"
+        },
+        {
+          "action": "approved",
+          "actorId": "user-demo-admin",
+          "actorName": "إدارة منصة كولني (بئر علي بن خليفة)",
+          "actorRole": "admin",
+          "time": "2026-12-06T10:58:25.429Z",
+          "note": "اعتماد إداري وإرسال الطلب إلى بيتزيريا النور (تجريبي)"
+        }
+      ],
+      "adminApprovedBy": "user-demo-admin",
+      "adminApprovedByName": "إدارة منصة كولني (بئر علي بن خليفة)",
+      "adminApprovedAt": "2026-12-06T10:58:25.429Z",
+      "courierId": "user-demo-delivery",
+      "courierName": "أنور الطرابلسي (Livreur Anouar)"
+    },
+    {
       "id": "order-1796288980694-96",
       "orderNumber": "KOU-6747",
       "idempotencyKey": "user-demo-customer:a2831bde-338b-43f6-b1e4-5f5f3aaff0bb",
@@ -1115,16 +1228,16 @@
       "deliveryFee": 1.5,
       "commissionAmount": 1.152,
       "total": 11.1,
-      "status": "delivering",
+      "status": "delivered",
       "adminApprovalStatus": "approved",
       "adminApprovedAt": "2026-12-01T13:15:56.130Z",
-      "deliveryWorkflowStatus": "on_the_way",
+      "deliveryWorkflowStatus": "delivered",
       "deliveryNeighborhood": "حي النور",
       "deliveryAddress": "شارع البيئة قرب جامع النور، بئر علي بن خليفة",
       "customerNotes": "الرجاء الاتصال قبل الوصول بـ 5 دقائق",
       "paymentMethod": "cash_on_delivery",
       "createdAt": "2026-12-01T13:14:56.130Z",
-      "updatedAt": "2026-12-01T13:34:56.130Z",
+      "updatedAt": "2026-12-06T11:02:03.754Z",
       "statusHistory": [
         {
           "status": "pending",
@@ -1145,6 +1258,11 @@
           "status": "delivering",
           "time": "2026-12-01T13:34:56.130Z",
           "note": "استلم عامل التوصيل (أنور) الوجبة وهو في الطريق إليك الآن 🛵"
+        },
+        {
+          "status": "delivered",
+          "time": "2026-12-06T11:02:03.754Z",
+          "note": "تم التسليم بنجاح واستخلاص 11.100 د.ت كاش."
         }
       ],
       "adminActionHistory": [
@@ -1411,6 +1529,179 @@
     }
   ],
   "notifications": [
+    {
+      "id": "notif-1796554940403-349",
+      "targetRole": "admin",
+      "title": "✓ اكتمل توصيل (KOU-7793)",
+      "titleFr": "✓ Livraison terminée (KOU-7793)",
+      "message": "أتم السائق أنور الطرابلسي (Livreur Anouar) توصيل KOU-7793 (23.000 د.ت).",
+      "messageFr": "أنور الطرابلسي (Livreur Anouar) a livré KOU-7793 (23.000 TND).",
+      "type": "delivered",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T11:02:20.403Z"
+    },
+    {
+      "id": "notif-1796554940403-548",
+      "restaurantId": "rest-2",
+      "targetRole": "restaurant",
+      "title": "✓ تم تسليم الطلب (KOU-7793)",
+      "titleFr": "✓ Commande livrée (KOU-7793)",
+      "message": "تم تسليم الطلب KOU-7793 للزبون بنجاح.",
+      "messageFr": "La commande KOU-7793 a été remise au client.",
+      "type": "delivered",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T11:02:20.403Z"
+    },
+    {
+      "id": "notif-1796554940403-822",
+      "userId": "user-demo-customer",
+      "title": "تم تسليم الطلب بنجاح 🎉",
+      "titleFr": "Commande livrée avec succès 🎉",
+      "message": "تم تسليم طلبك KOU-7793. شكراً لاختيارك كولني!",
+      "messageFr": "Votre commande KOU-7793 a été livrée.",
+      "type": "delivered",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T11:02:20.403Z"
+    },
+    {
+      "id": "notif-1796554931459-437",
+      "restaurantId": "rest-2",
+      "targetRole": "restaurant",
+      "title": "🛵 تم إسناد الطلب لسائق (KOU-7793)",
+      "titleFr": "🛵 Livreur assigné (KOU-7793)",
+      "message": "قبل عامل التوصيل (أنور الطرابلسي (Livreur Anouar)) الطلب وهو قادم للاستلام.",
+      "messageFr": "Le livreur (أنور الطرابلسي (Livreur Anouar)) arrive pour le retrait.",
+      "type": "delivering",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T11:02:11.459Z"
+    },
+    {
+      "id": "notif-1796554931459-117",
+      "userId": "user-demo-customer",
+      "title": "قبل عامل التوصيل طلبك 🛵",
+      "titleFr": "Livreur assigné à votre commande 🛵",
+      "message": "قبل عامل التوصيل (أنور) طلبك KOU-7793 وسيتوجه إلى بيتزيريا النور (تجريبي).",
+      "messageFr": "Le livreur (أنور) a accepté votre commande KOU-7793.",
+      "type": "delivering",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T11:02:11.459Z"
+    },
+    {
+      "id": "notif-1796554923754-988",
+      "targetRole": "admin",
+      "title": "✓ اكتمل توصيل (KOU-1042)",
+      "titleFr": "✓ Livraison terminée (KOU-1042)",
+      "message": "أتم السائق أنور الطرابلسي (Livreur Anouar) توصيل KOU-1042 (11.100 د.ت).",
+      "messageFr": "أنور الطرابلسي (Livreur Anouar) a livré KOU-1042 (11.100 TND).",
+      "type": "delivered",
+      "orderId": "order-demo-1",
+      "orderNumber": "KOU-1042",
+      "isRead": false,
+      "createdAt": "2026-12-06T11:02:03.754Z"
+    },
+    {
+      "id": "notif-1796554923754-979",
+      "restaurantId": "rest-1",
+      "targetRole": "restaurant",
+      "title": "✓ تم تسليم الطلب (KOU-1042)",
+      "titleFr": "✓ Commande livrée (KOU-1042)",
+      "message": "تم تسليم الطلب KOU-1042 للزبون بنجاح.",
+      "messageFr": "La commande KOU-1042 a été remise au client.",
+      "type": "delivered",
+      "orderId": "order-demo-1",
+      "orderNumber": "KOU-1042",
+      "isRead": false,
+      "createdAt": "2026-12-06T11:02:03.754Z"
+    },
+    {
+      "id": "notif-1796554923754-207",
+      "userId": "user-demo-customer",
+      "title": "تم تسليم الطلب بنجاح 🎉",
+      "titleFr": "Commande livrée avec succès 🎉",
+      "message": "تم تسليم طلبك KOU-1042. شكراً لاختيارك كولني!",
+      "messageFr": "Votre commande KOU-1042 a été livrée.",
+      "type": "delivered",
+      "orderId": "order-demo-1",
+      "orderNumber": "KOU-1042",
+      "isRead": false,
+      "createdAt": "2026-12-06T11:02:03.754Z"
+    },
+    {
+      "id": "notif-1796554766083-993",
+      "targetRole": "delivery",
+      "title": "🛵 طلب معتمد وجاهز قريباً (KOU-7793)",
+      "titleFr": "🛵 Course disponible (KOU-7793)",
+      "message": "طلب KOU-7793 لدى بيتزيريا النور (تجريبي) متجه إلى حي النور.",
+      "messageFr": "Commande KOU-7793 chez بيتزيريا النور (تجريبي) vers حي النور.",
+      "type": "pickup_ready",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T10:59:26.083Z"
+    },
+    {
+      "id": "notif-1796554766083-787",
+      "userId": "user-demo-customer",
+      "title": "تم قبول طلبك من المتجر ✅",
+      "titleFr": "Commande acceptée par le commerce ✅",
+      "message": "وافق بيتزيريا النور (تجريبي) على طلبك KOU-7793 وبدأ في التجهيز.",
+      "messageFr": "بيتزيريا النور (تجريبي) a accepté votre commande KOU-7793.",
+      "type": "order_status",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T10:59:26.083Z"
+    },
+    {
+      "id": "notif-1796554705429-265",
+      "restaurantId": "rest-2",
+      "targetRole": "restaurant",
+      "title": "🔔 طلب جديد معتمد من الإدارة (KOU-7793)",
+      "titleFr": "🔔 Nouvelle commande approuvée (KOU-7793)",
+      "message": "طلب جديد معتمد بقيمة 21.500 د.ت وصل لمتجرك وبانتظار القبول والتحضير.",
+      "messageFr": "Commande KOU-7793 approuvée (21.500 TND) prête à être acceptée.",
+      "type": "new_order",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T10:58:25.429Z"
+    },
+    {
+      "id": "notif-1796554678482-514",
+      "targetRole": "admin",
+      "title": "طلب جديد بانتظار المراجعة والاعتماد (KOU-7793)",
+      "titleFr": "Nouvelle commande à vérifier (KOU-7793)",
+      "message": "الزبون محمد الصالح بن عمارة (98123456) طلب من بيتزيريا النور (تجريبي) بقيمة 23.000 د.ت — بانتظار اعتمادك قبل إرساله للمتجر.",
+      "messageFr": "Client محمد الصالح بن عمارة (98123456) — بيتزيريا النور (تجريبي) (23.000 TND). En attente de validation.",
+      "type": "new_order",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T10:57:58.482Z"
+    },
+    {
+      "id": "notif-1796554678482-334",
+      "userId": "user-demo-customer",
+      "title": "تم استلام طلبك (KOU-7793) — بانتظار الإدارة",
+      "titleFr": "Commande KOU-7793 soumise — en attente de validation",
+      "message": "Your order has been submitted and is waiting for administration approval. (طلب رقم KOU-7793)",
+      "messageFr": "Votre commande KOU-7793 a été soumise et attend l'approbation de l'administration.",
+      "type": "order_status",
+      "orderId": "order-1796554678482-478",
+      "orderNumber": "KOU-7793",
+      "isRead": false,
+      "createdAt": "2026-12-06T10:57:58.482Z"
+    },
     {
       "id": "notif-1796298089710-493",
       "targetRole": "admin",
